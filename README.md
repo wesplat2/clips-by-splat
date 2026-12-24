@@ -28,7 +28,7 @@ While clipping at 1080p and 60 fps, it used 0.76% of the processor and 262 MB of
 
 - The installer isn't signed. Windows may warn you about it. Each release lists a SHA-256 checksum so you can check the file.
 - If you don't have VLC and FFmpeg, setup downloads them (about 200 MB).
-- Uploads, watch links and Social need a Splatcloud account, and there's no open sign-up for those.
+- Sign-in is closed for now. When the app asks, choose **Use without an account**, unless you already have one. Uploads, watch links and Social only work for people who already have an account.
 - It's mostly been tested on Windows 11 with NVIDIA. If it breaks on something else, [open an issue](https://github.com/wesplat2/clips-by-splat/issues) and say which graphics card you have.
 
 The game in the pictures isn't real. Sorry.
