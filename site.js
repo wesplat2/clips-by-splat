@@ -173,11 +173,4 @@ const wave = level => `<svg viewBox="0 0 ${N * 4} 100" preserveAspectRatio="none
 $('mixer').innerHTML = tracks.map(([id, name, on, level]) => `<label for="t-${id}"><input type="checkbox" role="switch" id="t-${id}" ${on ? 'checked' : ''}><span>${name}</span>${wave(level)}</label>`).join('') + '<div class="copy"><span>Your edited copy</span><div id="mix"></div></div>';
 const mix = () => { const on = tracks.filter(([id]) => $('t-' + id).checked); $('mix').innerHTML = wave(i => Math.sqrt(on.reduce((sum, t) => sum + t[3](i) ** 2, 0))); };
 $('mixer').addEventListener('change', mix); mix();
-
-// ---- Checksum
-$('copy').addEventListener('click', async () => {
-  let done = true; try { await navigator.clipboard.writeText($('hash').textContent); } catch { done = false; getSelection().selectAllChildren($('hash')); }
-  $('copy').textContent = done ? 'Copied' : 'Selected. Press Ctrl+C';
-  setTimeout(() => $('copy').textContent = 'Copy checksum', 2500);
-});
 }

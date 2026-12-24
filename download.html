@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Download Clips by Splat</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Clips by Splat 2.0.1 for 64-bit Windows 10 and 11. Free, no account needed to clip.">
+<meta property="og:title" content="Download Clips by Splat">
+<meta property="og:description" content="Version 2.0.1 for 64-bit Windows 10 and 11.">
+<meta property="og:image" content="https://wesplat2.github.io/clips-by-splat/images/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="36" height="36">Clips by Splat</a>
+  <nav aria-label="Main"><a href="./">About the app</a></nav>
+</header>
+
+<main id="main">
+<section class="hero band">
+  <h1>Download Clips by Splat</h1>
+  <div>
+    <p>For 64-bit Windows 10 and 11. Free, and you don’t need an account to clip.</p>
+    <p class="get"><a class="button" href="https://github.com/wesplat2/clips-by-splat/releases/download/v2.0.1/Clips-by-Splat-2.0.1-Setup-x64.exe">Download 2.0.1</a> <span>50 MB</span></p>
+  </div>
+</section>
+
+<section class="band film">
+  <div class="final">
+    <div>
+      <h2>Then what?</h2>
+      <p>Run the file and turn on clipping when it asks. Start a game, and press <b>Ctrl+Shift+F9</b> when something good has happened.</p>
+      <p>If VLC or FFmpeg is missing, setup downloads about 200 MB more.</p>
+      <p>Already have it? Open <b>Updates</b> in the app. Your clips and settings stay.</p>
+    </div>
+    <div>
+      <h3>Windows may warn you</h3>
+      <p>The file isn’t signed, so SmartScreen may stop it. To check that you have the real one, run this in PowerShell in your download folder:</p>
+      <pre><code>Get-FileHash .\Clips-by-Splat-2.0.1-Setup-x64.exe</code></pre>
+      <p>The result should be:</p>
+      <p class="hash"><code id="hash">980ABF5D08ECBF1BF4356D8783C727D81066497847A76FD419E84DDF2CDF9680</code></p>
+      <button id="copy" class="plain" type="button">Copy checksum</button>
+    </div>
+    <div>
+      <h3>Not tested yet</h3>
+      <p>Version 2.0.1 was tested on one Windows 11 PC with an NVIDIA card, with stand-ins for real games. Windows 10, AMD and Intel graphics, and a long session in a real game still need checking.</p>
+      <h3>Privacy</h3>
+      <p>The app has no ads, tracking or analytics. It asks GitHub for new versions, and goes online for Splatcloud when you use it.</p>
+      <p><a href="https://github.com/wesplat2/clips-by-splat/releases/tag/v2.0.1">What’s new in 2.0.1</a><br><a href="https://github.com/wesplat2/clips-by-splat/releases">Older versions</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <p>© Splat. Provided as is, without warranty. <a href="https://clips.splatcloud.eu/">Watch a clip</a> · <a href="https://github.com/wesplat2/clips-by-splat">GitHub</a></p>
+  <p>This page sets no cookies and loads nothing from other sites.</p>
+</footer>
+<script src="download.js"></script>
+</body>
+</html>

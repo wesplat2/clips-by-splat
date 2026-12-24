@@ -32,7 +32,7 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--mark);text-dec
 .button:hover{background:#ffda66}
 
 .film{background:#161616;color:#f0f0f0;--soft:#ababab;--mark:#f5c83c}
-.film.band:not(#download){padding-block:clamp(16px,2.2vw,32px)}
+.film.band[aria-label]{padding-block:clamp(16px,2.2vw,32px)}
 .sheet{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:center}
 .screen{position:relative}.screen canvas{width:100%;aspect-ratio:16/9;height:auto;display:block}
 #note{position:absolute;right:2.5%;top:4.4%;width:29%;height:auto;opacity:0;transition:opacity .2s}.kept #note{opacity:1}
