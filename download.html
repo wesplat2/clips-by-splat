@@ -5,60 +5,74 @@
 <title>Download Clips by Splat</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Clips by Splat 2.0.1 for 64-bit Windows 10 and 11. Free, no account needed to clip.">
+<meta name="theme-color" content="#1a1a1a">
 <meta property="og:title" content="Download Clips by Splat">
 <meta property="og:description" content="Version 2.0.1 for 64-bit Windows 10 and 11.">
 <meta property="og:image" content="https://wesplat2.github.io/clips-by-splat/images/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clips.splatcloud.eu/app/download">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="band">
-  <a class="brand" href="./"><img src="icon.svg" alt="" width="36" height="36">Clips by Splat</a>
-  <nav aria-label="Main"><a href="./">About the app</a></nav>
+<header class="in">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Clips by Splat</a>
+  <nav><a href="./">About the app</a><a href="demo">Demo</a></nav>
 </header>
 
 <main id="main">
-<section class="hero band">
-  <h1>Download Clips by Splat</h1>
-  <div>
-    <p>For 64-bit Windows 10 and 11. Free, and you don’t need an account to clip.</p>
-    <p class="get"><a class="button" href="https://github.com/wesplat2/clips-by-splat/releases/download/v2.0.1/Clips-by-Splat-2.0.1-Setup-x64.exe">Download 2.0.1</a> <span>50 MB</span></p>
+<section class="in hello">
+    <h1>Clips by Splat 2.0.1 for Windows</h1>
+    <div class="get"><a class="button" href="https://github.com/wesplat2/clips-by-splat/releases/download/v2.0.1/Clips-by-Splat-2.0.1-Setup-x64.exe">Download 2.0.1</a><p>50 MB, for 64-bit Windows 10 and 11. <br>Free, and you don’t need an account to clip.</p></div>
+</section>
+
+<section class="in">
+  <div class="closed">
+    <h3>Sign-in is closed for now</h3>
+    <p>When the app asks, choose <b>Use without an account</b>, unless you already have one. You can still save, watch and cut clips.</p>
   </div>
 </section>
 
-<section class="band film">
-  <div class="final">
+<section class="in talk">
+    <h2>Then what?</h2>
+    <ol class="steps">
+      <li>Run the file, and turn on clipping when it asks.</li>
+      <li>Start a game, and press the shortcut when something good has happened. It’s in <b>Settings</b>, under <b>Capture</b>, and you can change it there.</li>
+    </ol>
+    <h2>What it may add</h2>
     <div>
-      <h2>Then what?</h2>
-      <p>Run the file and turn on clipping when it asks. Start a game, and press <b>Ctrl+Shift+F9</b> when something good has happened.</p>
-      <p>The app offers a sign-in the first time. That is closed for now, so choose <b>Use without an account</b>, unless you already have one.</p>
       <p>If VLC or FFmpeg is missing, setup downloads about 200 MB more.</p>
-      <p>Already have it? Open <b>Updates</b> in the app. Your clips and settings stay.</p>
     </div>
-    <div>
-      <h3>Windows may warn you</h3>
-      <p>The file isn’t signed, so SmartScreen may stop it. To check that you have the real one, run this in PowerShell in your download folder:</p>
-      <pre><code>Get-FileHash .\Clips-by-Splat-2.0.1-Setup-x64.exe</code></pre>
-      <p>The result should be:</p>
-      <p class="hash"><code id="hash">980ABF5D08ECBF1BF4356D8783C727D81066497847A76FD419E84DDF2CDF9680</code></p>
-      <button id="copy" class="plain" type="button">Copy checksum</button>
-    </div>
-    <div>
-      <h3>Not tested yet</h3>
-      <p>Version 2.0.1 was tested on one Windows 11 PC with an NVIDIA card, with stand-ins for real games. Windows 10, AMD and Intel graphics, and a long session in a real game still need checking.</p>
-      <h3>Privacy</h3>
-      <p>The app has no ads, tracking or analytics. It asks GitHub for new versions, and goes online for Splatcloud when you use it.</p>
-      <p><a href="https://github.com/wesplat2/clips-by-splat/releases/tag/v2.0.1">What’s new in 2.0.1</a><br><a href="https://github.com/wesplat2/clips-by-splat/releases">Older versions</a></p>
-    </div>
-  </div>
+    <h2>Already have it?</h2>
+    <div><p>Open <b>Updates</b> in the app. Your clips and settings stay.</p></div>
 </section>
-</main>
 
-<footer class="band">
-  <p>© Splat. Provided as is, without warranty. <a href="https://clips.splatcloud.eu/">Watch a clip</a> · <a href="https://github.com/wesplat2/clips-by-splat">GitHub</a></p>
-  <p>This page sets no cookies and loads nothing from other sites.</p>
+<section class="in talk">
+    <h2>If Windows warns you</h2>
+    <div>
+      <p>The file isn’t signed, so SmartScreen may stop it. To check that you have the real one, open PowerShell in your download folder and run this:</p>
+      <p><code>Get-FileHash .\Clips-by-Splat-2.0.1-Setup-x64.exe</code></p>
+      <p>The result should be:</p>
+      <p><code class="sum" id="hash">980ABF5D08ECBF1BF4356D8783C727D81066497847A76FD419E84DDF2CDF9680</code></p>
+      <button id="copy" type="button">Copy checksum</button>
+    </div>
+</section>
+
+<section class="in talk">
+    <h2>Not tested yet</h2>
+    <div><p>Version 2.0.1 was tested on one Windows 11 PC with an NVIDIA card, with stand-ins for real games. Windows 10, AMD and Intel graphics, and a long session in a real game still need checking.</p></div>
+    <h2>The numbers</h2>
+    <div><p>The processor and memory numbers on the main page are from version 2.0.0 on one Windows 11 PC with an NVIDIA card. It was recording a test picture, so a real game on your PC will give other numbers.</p></div>
+    <h2 id="privacy">Privacy</h2>
+    <div><p>The app has no ads, tracking or analytics. It asks GitHub for new versions, and goes online for Splatcloud when you use it.</p></div>
+    <h2>Other versions</h2>
+    <div><p><a href="https://github.com/wesplat2/clips-by-splat/releases/tag/v2.0.1">What’s new in 2.0.1</a>, and <a href="https://github.com/wesplat2/clips-by-splat/releases">all the older ones</a>.</p></div>
+</section>
+
+</main>
+<footer class="in">
+  <p>© 2026-27 splat. Provided as is, without warranty. This page sets no cookies and loads nothing from other sites. <a href="#privacy">Privacy</a>, <a href="https://clips.splatcloud.eu/">watch a clip</a>, or <a href="https://github.com/wesplat2/clips-by-splat">see it on GitHub</a>.</p>
 </footer>
 <script src="download.js"></script>
 </body>

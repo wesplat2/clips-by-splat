@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Demo · Clips by Splat</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Play a small made-up game, save a clip of it and cut it, right in your browser.">
+<meta name="theme-color" content="#1a1a1a">
+<meta property="og:title" content="Try Clips by Splat">
+<meta property="og:description" content="Play a small made-up game, save a clip of it and cut it, right in your browser.">
+<meta property="og:image" content="https://wesplat2.github.io/clips-by-splat/images/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clips.splatcloud.eu/app/demo">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="in">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Clips by Splat</a>
+  <nav><a href="./">About the app</a><a class="button" href="download">Download</a></nav>
+</header>
+
+<main id="main">
+<section class="in hello">
+  <h1>Save a clip and cut it</h1>
+  <p>Drive until something good happens, save it, then open the clip and take the boring part out.</p>
+</section>
+
+<section class="in try" aria-label="Try it">
+  <div class="app" id="app">
+    <div class="top"><img src="icon.svg" alt="" width="24" height="24"><span id="name">Clips by Splat</span><button id="close" type="button" hidden>Back to the game</button><span id="state"><i></i>Clipping: Canyon Run</span></div>
+
+    <div id="live">
+      <div class="screen">
+        <canvas id="game" role="img" aria-label="A small game: a blue buggy drives through a desert, jumps over canyons and does backflips."></canvas>
+        <p id="note" aria-hidden="true"><b>Clipped</b>Canyon Run</p>
+      </div>
+      <canvas id="film" role="img" aria-label="What just happened in the game, as a strip of film."></canvas>
+      <div class="keys">
+        <button id="save" class="yes" type="button">Save clip</button>
+        <button id="open" class="yes" type="button" hidden>Open the clip</button>
+        <button id="back" type="button"><kbd>←</kbd>Lean back</button>
+        <button id="gas" type="button"><kbd>→</kbd>Drive</button>
+        <button id="pause" class="quiet" type="button">Pause</button>
+      </div>
+      <p id="said" role="status"></p>
+      <noscript><p>This part needs JavaScript. The rest of the page doesn’t.</p></noscript>
+    </div>
+
+    <div id="edit" hidden>
+      <canvas id="view" role="img" aria-label="The saved clip."></canvas>
+      <div class="bar">
+        <button id="play" class="yes" type="button">Play</button>
+        <span id="time">00:00.00 / 00:30.00</span>
+        <button id="split" type="button">Split at playhead</button>
+        <button id="remove" type="button">Remove segment</button>
+        <button id="undo" type="button" disabled>Undo</button>
+      </div>
+      <div class="tracks">
+        <span class="label">Timeline</span>
+        <div id="line">
+          <canvas id="frames"></canvas>
+          <button id="from" type="button" role="slider" aria-label="Start of the clip" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"></button>
+          <button id="to" type="button" role="slider" aria-label="End of the clip" aria-valuemin="0" aria-valuemax="30" aria-valuenow="30"></button>
+          <button id="head" type="button" role="slider" aria-label="Playhead" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"></button>
+        </div>
+        <label><input type="checkbox" role="switch" id="t-game" checked>Game</label><canvas class="wave" id="w-game"></canvas>
+        <label><input type="checkbox" role="switch" id="t-discord" checked>Discord</label><canvas class="wave" id="w-discord"></canvas>
+        <label><input type="checkbox" role="switch" id="t-music" checked>Music</label><canvas class="wave" id="w-music"></canvas>
+        <label><input type="checkbox" role="switch" id="t-mic" checked>Microphone</label><canvas class="wave" id="w-mic"></canvas>
+      </div>
+      <div class="done"><p id="sum" role="status"></p><button id="keep" class="yes" type="button">Save edited copy</button></div>
+      <p class="fine">There’s no real sound on this page. In the app, leaving out Discord or music needs Windows 11, and <b>Separate Discord and music</b> turned on before you record. It works with the Discord app and music apps such as Spotify, but not in a browser.</p>
+    </div>
+  </div>
+  <p class="fine">A small copy of the app, with a made-up game in it. In the real one you play your own.</p>
+</section>
+
+</main>
+<footer class="in">
+  <p>© 2026-27 splat. Provided as is, without warranty. This page sets no cookies and loads nothing from other sites. <a href="download#privacy">Privacy</a>, <a href="https://clips.splatcloud.eu/">watch a clip</a>, or <a href="https://github.com/wesplat2/clips-by-splat">see it on GitHub</a>.</p>
+</footer>
+<script src="game.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

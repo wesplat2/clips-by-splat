@@ -4,122 +4,88 @@
 <meta charset="utf-8">
 <title>Clips by Splat</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A light Windows app that saves the last 30 seconds of your game when you press a shortcut. No ads, no tracking, no account needed to clip.">
+<meta name="description" content="A Windows app that saves what just happened in your game when you press a shortcut. No ads, no tracking, no account needed to clip.">
+<meta name="theme-color" content="#1a1a1a">
 <meta property="og:title" content="Clips by Splat">
-<meta property="og:description" content="Press a shortcut after something good happens in your game, and the last 30 seconds are saved as a video.">
+<meta property="og:description" content="A Windows app that saves what just happened in your game. Free, for Windows 10 and 11.">
 <meta property="og:image" content="https://wesplat2.github.io/clips-by-splat/images/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clips.splatcloud.eu/app/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="band">
-  <a class="brand" href="#main"><img src="icon.svg" alt="" width="36" height="36">Clips by Splat</a>
-  <nav aria-label="Main">
-    <a href="#edit">Editing</a>
-    <a href="#light">Performance</a>
-    <a href="#sharing">Sharing</a>
-    <a href="#settings">Settings</a>
-    <a href="download">Download</a>
-  </nav>
+<header class="in">
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">Clips by Splat</a>
+  <nav><a href="demo">Demo</a><a class="button" href="download">Download</a></nav>
 </header>
 
 <main id="main">
-<section class="hero band">
-  <h1>Save the clip after it happened</h1>
+<section class="over">
+  <video id="games-video" muted loop playsinline preload="metadata" poster="video/games.jpg" aria-hidden="true" tabindex="-1"><source src="video/games-phone.mp4" media="(max-width:700px)" type="video/mp4"><source src="video/games.mp4" type="video/mp4"></video>
+  <div class="in">
+    <h1>Save the clip <span class="line">after it happened</span></h1>
+    <p>While you play, Clips by Splat keeps the last bit of your game ready. Press a shortcut, and it’s a video on your PC.</p>
+    <div class="get"><a class="button" href="download">Download for Windows</a><a class="button other" href="demo">Try the demo</a></div>
+    <p class="free">Free, for Windows 10 and 11. No account needed to clip.</p>
+  </div>
+  <button id="stop" type="button" hidden>Pause the video</button>
+</section>
+
+<section class="in two" id="games">
   <div>
-    <p>While you play, Clips by Splat keeps the last 30 seconds ready. Press the shortcut and they become a video on your PC.</p>
-    <p class="get"><a class="button" href="download">Download for Windows</a> <span>Version 2.0.1, 50 MB</span></p>
-  </div>
-</section>
-
-<section class="film band" aria-label="Try saving a clip">
-  <div class="sheet">
-    <div class="screen"><canvas id="game" width="960" height="540" role="img" aria-label="A made-up game: a blue buggy races through a desert and does a backflip over a canyon."></canvas><img id="note" src="images/note.webp" width="414" height="134" alt=""></div>
-    <div class="strip" id="strip" role="img" aria-label="Eight small frames from the last 30 seconds of the game."></div>
-  </div>
-  <div class="press">
-    <button id="save" type="button"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F9</kbd><span>Save clip</span></button>
-    <p id="saved" role="status">Circled: the 30 seconds you would get.</p>
-    <p class="aside">A made-up game, sped up.</p>
-  </div>
-</section>
-
-<section class="band settings" id="edit">
-  <div>
-    <h2>Cut out the boring part</h2>
-    <p>Drag the ends, split the clip, remove the middle and save a copy. The original stays as it was.</p>
-  </div>
-  <figure><img src="images/editor.webp" width="1776" height="1082" loading="lazy" alt="The editor in Clips by Splat: a clip of the made-up game, with its timeline and handles at both ends."></figure>
-</section>
-
-<section class="band" id="sound">
-  <div class="intro">
-    <h2>Leave Discord out of it</h2>
-    <p>When you edit a clip, you can turn off Discord, your music, the game or your own microphone. The new copy is made without it.</p>
-  </div>
-  <div class="mixer" id="mixer"></div>
-  <p class="note">The original clip keeps everything. This needs Windows 11, and <b>Separate Discord and music</b> turned on before you record. It works with the Discord app and music apps such as Spotify, but not in a browser.</p>
-</section>
-
-<section class="band yellow" id="light">
-  <h2>What it takes from your PC</h2>
-  <dl>
-    <div><dt>of the processor while clipping at 1080p, 60 fps</dt><dd>0.76%</dd></div>
-    <div><dt>of memory while clipping, app and encoder together</dt><dd>262 MB</dd></div>
-    <div><dt>of memory when it’s open and idle</dt><dd>81 MB</dd></div>
-  </dl>
-  <p class="note">Measured with version 2.0.0 on one Windows 11 PC with an NVIDIA graphics card, recording a test picture. A real game and another PC will give different numbers.</p>
-</section>
-
-<section class="band" id="sharing">
-  <div class="intro">
-    <h2>Who can see your clip</h2>
-    <div>
-      <p>Only you, until you choose otherwise. Saving, watching and trimming need no account.</p>
-      <p><b>Sign-in is closed for now.</b> Uploads, links and Social only work for people who already have an account.</p>
-    </div>
-  </div>
-  <ol class="ledger">
-    <li><h3>Save it</h3><p>The video stays in a folder on your PC.</p><strong>Only you</strong></li>
-    <li><h3>Upload it</h3><p>A copy goes to your private Splatcloud library.</p><strong>Only you</strong></li>
-    <li><h3>Copy a link</h3><p>The link works for up to seven days, and you can revoke it sooner. Clips over 50 MB get a smaller copy made to play in Discord.</p><strong>Anyone with the link</strong></li>
-    <li><h3>Post it to Social</h3><p>Your group can watch, like and reply. You can delete the post and keep the clip.</p><strong>Your approved group</strong></li>
-  </ol>
-</section>
-
-<section class="band settings" id="settings">
-  <div>
-    <h2>What you can set</h2>
-    <p>Clipping starts by itself when a game it knows is running. Add yours if it isn’t found. Changes count at once, even in the middle of a game.</p>
-    <dl>
-      <div><dt>Clip length</dt><dd>15 seconds to 5 minutes</dd></div>
-      <div><dt>Resolution</dt><dd>480p to 2160p</dd></div>
-      <div><dt>Frame rate</dt><dd>30 to 120 fps</dd></div>
-      <div><dt>Format</dt><dd>H.264 or AV1</dd></div>
-      <div><dt>Encoder</dt><dd>GPU or CPU</dd></div>
-      <div><dt>Held in</dt><dd>Disk or RAM</dd></div>
-      <div><dt>Microphone</dt><dd>Off until you turn it on, with noise reduction</dd></div>
-      <div><dt>Look</dt><dd>Nine themes, dark and light</dd></div>
-      <div><dt>Languages</dt><dd>English and Italian</dd></div>
-    </dl>
+    <h2>It starts when your game does</h2>
+    <p>You turn clipping on once. It knows over 200 games, and whatever Steam, Epic, Xbox, GOG, EA, Ubisoft or Rockstar installed. If it misses yours, you can add it.</p>
+    <p>You pick the shortcut, and how long a clip is: from 15 seconds to 5 minutes. The video goes from 480p to 2160p and from 30 to 120 fps. Your microphone is off until you turn it on.</p>
   </div>
   <figure>
-    <img src="images/capture.webp" width="1776" height="1082" loading="lazy" alt="The Capture settings in Clips by Splat, with clip length, save shortcut, quality, format and encoder.">
-    <figcaption>Capture settings in version 2.0.1</figcaption>
+    <img src="images/capture.webp" width="1776" height="1082" loading="lazy" alt="The Capture settings of Clips by Splat 2.0.1. Four of them are circled: clip length, save shortcut, missing a game, and quality.">
+    <svg viewBox="0 0 1300 792" aria-hidden="true">
+      <path d="M832 246C828 214 905 217 962 219S1081 214 1077 243 1003 268 944 267 836 275 834 238"/>
+      <path d="M897 301C894 274 950 274 990 275S1078 272 1075 300 1022 325 975 323 899 330 899 293"/>
+      <path d="M939 484C935 456 981 457 1011 457S1078 453 1076 482 1031 508 996 506 940 512 941 475"/>
+      <path d="M831 591C827 561 899 562 958 563S1082 559 1078 589 1003 615 945 612 833 619 833 582"/>
+    </svg>
   </figure>
 </section>
 
-<section class="band film" id="get">
-  <h2>That’s it. Go play something.</h2>
-  <p class="get"><a class="button" href="download">Download for Windows</a></p>
+<section class="in" id="clips">
+  <h2>Keep it, or send it to somebody</h2>
+  <img class="library" src="images/library.webp" width="1776" height="520" loading="lazy" alt="The Library in the app, with a search box, a filter for games, and four clips of the desert game.">
+  <ul class="who">
+    <li><b>Save it</b><span>The video stays in a folder on your PC.</span><em>Only you can see it</em></li>
+  </ul>
+  <div class="closed">
+    <h3>Sign-in is closed for now</h3>
+    <p>You can save, watch and cut clips without an account. Uploading, links and Social only work if you already have one.</p>
+  </div>
+  <ul class="who">
+    <li><b>Upload it</b><span>A copy goes to your private library.</span><em>Only you</em></li>
+    <li><b>Copy a link</b><span>It works for up to seven days, and you can revoke it sooner. If the clip is over 50 MB, the link gets a smaller copy that plays in Discord.</span><em>Anyone with the link</em></li>
+    <li><b>Post it to Social</b><span>Your group can watch, like and reply. Deleting the post keeps the clip.</span><em>Your approved group</em></li>
+  </ul>
+</section>
+
+<section class="in" id="cost">
+  <h2>What it took from our PC</h2>
+  <dl class="cost">
+    <div><dt>of the processor while clipping at 1080p and 60 fps</dt><dd>0.76%</dd></div>
+    <div><dt>of memory while clipping</dt><dd>262 MB</dd></div>
+    <div><dt>of memory when it’s open and doing nothing</dt><dd>81 MB</dd></div>
+  </dl>
+  <p>There are no ads and no tracking in it.</p>
+</section>
+
+<section class="last">
+  <div class="in">
+    <h2>Get it before your next game</h2>
+    <div class="get"><a class="button" href="download">Download for Windows</a><p>Free, for Windows 10 and 11.</p></div>
+  </div>
 </section>
 </main>
-
-<footer class="band">
-  <p>© Splat. Provided as is, without warranty. <a href="https://clips.splatcloud.eu/">Watch a clip</a> · <a href="https://github.com/wesplat2/clips-by-splat">GitHub</a></p>
-  <p>This page sets no cookies and loads nothing from other sites.</p>
+<footer class="in">
+  <p>© 2026-27 splat. Provided as is, without warranty. This page sets no cookies and loads nothing from other sites. <a href="download#privacy">Privacy</a>, <a href="https://clips.splatcloud.eu/">watch a clip</a>, or <a href="https://github.com/wesplat2/clips-by-splat">see it on GitHub</a>.</p>
 </footer>
 <script src="site.js"></script>
 </body>
