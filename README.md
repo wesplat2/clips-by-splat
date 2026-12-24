@@ -4,7 +4,7 @@
 
 Press a shortcut after something good happens in your game, and the last 30 seconds are saved as a video. You can set it anywhere from 15 seconds to 5 minutes.
 
-**[Download for Windows](https://github.com/wesplat2/clips-by-splat/releases/latest)** · [Website](https://wesplat2.github.io/clips-by-splat/) · [Watch a clip](https://clips.splatcloud.eu/)
+**[Download for Windows](https://github.com/wesplat2/clips-by-splat/releases/latest)** · [Website](https://clips.splatcloud.eu/app/) · [Watch a clip](https://clips.splatcloud.eu/)
 
 For 64-bit Windows 10 and 11. Free, no ads, and you don't need an account to clip.
 
