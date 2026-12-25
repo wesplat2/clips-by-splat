@@ -26,18 +26,80 @@
   <video id="games-video" muted loop playsinline preload="metadata" poster="video/games.jpg" aria-hidden="true" tabindex="-1"><source src="video/games-phone.mp4" media="(max-width:700px)" type="video/mp4"><source src="video/games.mp4" type="video/mp4"></video>
   <div class="in">
     <h1>Save the clip <span class="line">after it happened</span></h1>
-    <p>While you play, Clips by Splat keeps the last bit of your game ready. Press a shortcut, and it’s a video on your PC.</p>
-    <div class="get"><a class="button" href="download">Download for Windows</a><a class="button other" href="demo">Try the demo</a></div>
-    <p class="free">Free, for Windows 10 and 11. No account needed to clip.</p>
+    <p>You weren’t recording? The app was. Press a shortcut, and the play you just made is a video on your PC.</p>
+    <div class="get"><a class="button" href="download">Download free for Windows</a><a class="button other" href="demo">Try the demo</a></div>
+    <ul class="free"><li>No account</li><li>No ads</li><li>No watermark</li></ul>
   </div>
-  <button id="stop" type="button" hidden>Pause the video</button>
+  <button id="stop" type="button" hidden>Pause the videos</button>
+</section>
+
+<section class="in" id="why">
+  <h2>Nobody believes you without the clip</h2>
+  <div class="moments">
+    <figure><video class="play" muted loop playsinline preload="none" poster="video/shot.jpg" width="960" height="540" aria-label="Valorant: a headshot through the smoke."><source src="video/shot.mp4" type="video/mp4"></video><figcaption>The shot you’ll bring up for a year</figcaption></figure>
+    <figure><video class="play" muted loop playsinline preload="none" poster="video/drift.jpg" width="720" height="406" aria-label="Forza Horizon: a small yellow car drifts for an Ultimate Skill Chain."><source src="video/drift.mp4" type="video/mp4"></video><figcaption>The drift that finally went right</figcaption></figure>
+    <figure><video class="play" muted loop playsinline preload="none" poster="video/drive.jpg" width="720" height="406" aria-label="GTA: close behind two cars on a highway."><source src="video/drive.mp4" type="video/mp4"></video><figcaption>The drive that should’ve ended in a crash</figcaption></figure>
+  </div>
+  <p>You never know which round will be the good one. So the app keeps the last bit of every game you play, and you only decide afterwards.</p>
+</section>
+
+<section class="in two" id="sound">
+  <div>
+    <h2>Your friend said something? Mute them</h2>
+    <p>Discord, your music and your microphone can each have their own track. Leave one out when you cut the clip, and nobody hears it.</p>
+    <p class="fine">This needs Windows 11, and <b>Separate Discord and music</b> turned on before you record. It works with the Discord app and music apps such as Spotify, but not in a browser.</p>
+  </div>
+  <div class="mix">
+    <div class="tracks">
+      <label><input type="checkbox" role="switch" id="m-game" checked>Game</label><canvas class="wave" id="v-game"></canvas>
+      <label><input type="checkbox" role="switch" id="m-discord">Discord</label><canvas class="wave" id="v-discord"></canvas>
+      <label><input type="checkbox" role="switch" id="m-music" checked>Music</label><canvas class="wave" id="v-music"></canvas>
+      <label><input type="checkbox" role="switch" id="m-mic" checked>Microphone</label><canvas class="wave" id="v-mic"></canvas>
+    </div>
+    <p id="mixed" role="status">In your clip: game, music and microphone.</p>
+  </div>
+</section>
+
+<section class="in two" id="catch">
+  <div>
+    <h2>So what’s the catch?</h2>
+    <p>It only runs on Windows, and Windows may warn you when you install it, because the installer isn’t signed. That’s all.</p>
+    <p>What you clip is an ordinary video in a folder on your PC, up to 2160p and 120 fps. It’s yours, and it stays there until you delete it.</p>
+    <div class="get"><a class="button" href="download">Download free for Windows</a></div>
+  </div>
+  <ul class="gone" aria-label="Things it doesn’t have">
+    <li><s>Make an account first</s></li>
+    <li><s>Pay for better quality</s></li>
+    <li><s>A watermark on your clip</s></li>
+    <li><s>Ads</s></li>
+    <li><s>Tracking</s></li>
+  </ul>
+</section>
+
+<section class="in two flip" id="cut">
+  <img class="editor" src="images/editor.webp" width="1776" height="1082" loading="lazy" alt="The editor in Clips by Splat, with a clip on the timeline, yellow handles at both ends, and buttons to split it and to save an edited copy.">
+  <div>
+    <h2>Cut out the boring part</h2>
+    <p>Drag the ends in, split it, remove the middle and save a copy. The original stays as it was.</p>
+    <p>You can do it right here first, with a small made-up game.</p>
+    <div class="get"><a class="button" href="demo">Try the demo</a></div>
+  </div>
+</section>
+
+<section class="in" id="cost">
+  <h2>What it took from our PC</h2>
+  <dl class="cost">
+    <div><dt>of the processor while clipping at 1080p and 60 fps</dt><dd>0.76%</dd></div>
+    <div><dt>of memory while clipping</dt><dd>262 MB</dd></div>
+    <div><dt>of memory when it’s open and doing nothing</dt><dd>81 MB</dd></div>
+  </dl>
 </section>
 
 <section class="in two" id="games">
   <div>
     <h2>It starts when your game does</h2>
     <p>You turn clipping on once. It knows over 200 games, and whatever Steam, Epic, Xbox, GOG, EA, Ubisoft or Rockstar installed. If it misses yours, you can add it.</p>
-    <p>You pick the shortcut, and how long a clip is: from 15 seconds to 5 minutes. The video goes from 480p to 2160p and from 30 to 120 fps. Your microphone is off until you turn it on.</p>
+    <p>You pick the shortcut, and how long a clip is: from 15 seconds to 5 minutes. Your microphone is off until you turn it on.</p>
   </div>
   <figure>
     <img src="images/capture.webp" width="1776" height="1082" loading="lazy" alt="The Capture settings of Clips by Splat 2.0.1. Four of them are circled: clip length, save shortcut, missing a game, and quality.">
@@ -51,36 +113,29 @@
 </section>
 
 <section class="in" id="clips">
-  <h2>Keep it, or send it to somebody</h2>
+  <h2>They’re all in one place</h2>
   <img class="library" src="images/library.webp" width="1776" height="520" loading="lazy" alt="The Library in the app, with a search box, a filter for games, and four clips of the desert game.">
   <ul class="who">
     <li><b>Save it</b><span>The video stays in a folder on your PC.</span><em>Only you can see it</em></li>
   </ul>
   <div class="closed">
     <h3>Sign-in is closed for now</h3>
-    <p>You can save, watch and cut clips without an account. Uploading, links and Social only work if you already have one.</p>
+    <p>You don’t need an account to save, watch and cut clips. If you already have one, you can also upload them, copy a link that works for up to seven days, and post to your group.</p>
   </div>
-  <ul class="who">
-    <li><b>Upload it</b><span>A copy goes to your private library.</span><em>Only you</em></li>
-    <li><b>Copy a link</b><span>It works for up to seven days, and you can revoke it sooner. If the clip is over 50 MB, the link gets a smaller copy that plays in Discord.</span><em>Anyone with the link</em></li>
-    <li><b>Post it to Social</b><span>Your group can watch, like and reply. Deleting the post keeps the clip.</span><em>Your approved group</em></li>
-  </ul>
-</section>
-
-<section class="in" id="cost">
-  <h2>What it took from our PC</h2>
-  <dl class="cost">
-    <div><dt>of the processor while clipping at 1080p and 60 fps</dt><dd>0.76%</dd></div>
-    <div><dt>of memory while clipping</dt><dd>262 MB</dd></div>
-    <div><dt>of memory when it’s open and doing nothing</dt><dd>81 MB</dd></div>
-  </dl>
-  <p>There are no ads and no tracking in it.</p>
 </section>
 
 <section class="last">
   <div class="in">
-    <h2>Get it before your next game</h2>
-    <div class="get"><a class="button" href="download">Download for Windows</a><p>Free, for Windows 10 and 11.</p></div>
+    <div>
+      <h2>Get it before your next game</h2>
+      <div class="get"><a class="button" href="download">Download free for Windows</a><a class="button other" href="demo">Try the demo</a></div>
+      <p>Free, for Windows 10 and 11. No account needed to clip.</p>
+    </div>
+    <ol>
+      <li>Run the file, and turn on clipping when it asks.</li>
+      <li>Start a game.</li>
+      <li>Something good happens. Press the shortcut, and you have the clip.</li>
+    </ol>
   </div>
 </section>
 </main>
